@@ -67,3 +67,16 @@ footer {
     padding: 16px;
   }
 }
+main h2,
+main h3 {
+  margin-bottom: 10px;
+}
+
+main ul {
+  margin-left: 20px;
+  margin-bottom: 14px;
+}
+
+main li {
+  margin-bottom: 6px;
+}

@@ -80,3 +80,10 @@ main ul {
 main li {
   margin-bottom: 6px;
 }
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 16px 0;
+  border-radius: 6px;
+}

@@ -87,3 +87,12 @@ img {
   margin: 16px 0;
   border-radius: 6px;
 }
+figure {
+  margin: 16px 0;
+}
+
+figcaption {
+  font-size: 0.875rem;
+  color: #555555;
+  margin-top: 6px;
+}

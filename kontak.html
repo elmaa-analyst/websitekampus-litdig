@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hubungi Kami</title>
+  <link rel="stylesheet" href="css/style.css">
   <style>
     * {
       box-sizing: border-box;
@@ -15,9 +16,6 @@
     body {
       background-color: #f4f6f9;
       color: #1f2937;
-      display: flex;
-      justify-content: center;
-      align-items: center;
       min-height: 100vh;
       padding: 24px;
     }
@@ -25,6 +23,7 @@
     .contact-wrapper {
       width: 100%;
       max-width: 880px;
+      margin: 24px auto;
       background: #ffffff;
       border-radius: 14px;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
@@ -32,6 +31,17 @@
       grid-template-columns: 1fr 1.2fr;
       overflow: hidden;
     }
+
+    header {
+  background-color: #0b4a8b;
+  color: #ffffff;
+  padding: 16px 24px;
+}
+
+header nav a {
+  color: #ffffff;
+  text-decoration: none;
+}
 
     .contact-info {
       background: #1e3a8a;
@@ -138,6 +148,19 @@
   </style>
 </head>
 <body>
+  <header>
+    <h1>National University of Singapore</h1>
+    <nav>
+      <a href="index.html">Beranda</a> |
+      <a href="profil.html">Profil</a> |
+      <a href="fakultas-dan-prodi.html">Fakultas dan Prodi</a> |
+      <a href="berita.html">Berita</a> |
+      <a href="fasilitas.html">Fasilitas</a> |
+      <a href="pendaftaran-mahasiswa-baru.html">Pendaftaran Mahasiswa Baru</a> |
+      <a href="kontak.html">Kontak</a>
+    </nav>
+  </header>
+
   <div class="contact-wrapper">
     <aside class="contact-info">
       <div>
@@ -190,5 +213,8 @@
       form.reset();
     });
   </script>
+<footer>
+    <p>Bukan website resmi.</p>
+  </footer>
 </body>
 </html>

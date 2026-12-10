@@ -100,7 +100,7 @@ figcaption {
   background-image:
     linear-gradient(rgba(10, 25, 47, 0.62), rgba(10, 25, 47, 0.62)),
     url("../images/andy-wang-BLQei6Re_Io-unsplash.jpg");
-  background-size: contain;
+  background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   background-color: #0b4a8b;

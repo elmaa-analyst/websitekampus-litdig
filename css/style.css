@@ -96,3 +96,30 @@ figcaption {
   color: #555555;
   margin-top: 6px;
 }
+.banner-teks {
+  background-image:
+    linear-gradient(rgba(10, 25, 47, 0.62), rgba(10, 25, 47, 0.62)),
+    url("../images/andy-wang-BLQei6Re_Io-unsplash.jpg");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #0b4a8b;
+  min-height: 320px;
+  color: #ffffff;
+  padding: 36px 28px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.banner-teks p,
+.banner-teks a {
+  color: #ffffff;
+}
+
+.banner-teks a {
+  text-decoration: underline;
+  font-weight: 600;
+}

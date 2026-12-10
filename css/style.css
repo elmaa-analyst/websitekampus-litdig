@@ -175,3 +175,33 @@ figcaption {
 .profil-bg li {
   margin-bottom: 6px;
 }
+
+@media (max-width: 768px) {
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 12px;
+  }
+
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+    margin: 16px;
+  }
+
+  .banner-teks,
+  .profil-bg {
+    padding: 24px 18px;
+    min-height: auto;
+  }
+
+  .img-lebar,
+  .img-sedang {
+    height: 200px;
+  }
+
+  .img-kecil {
+    width: 120px;
+    height: 85px;
+  }
+}
